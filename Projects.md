@@ -14,5 +14,5 @@
 ![Lotus Laxmi](https://im.proptiger.com/1/648715/6/lotus-group-laxmi-elevation-692254.jpeg)
 
 
-## [Kavivarya Suresh Bhatt Audatorium](https://www.google.com/search?q=kavivarya+suresh+bhat+auditorium+nagpur&sxsrf=ALeKk03osxMvQm5B92lPqCYMqwC3ti6X2w:1626956565565&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiQyJ7B1fbxAhWFfn0KHedqAtQQ_AUoA3oECAEQBQ&biw=1920&bih=981)
+## [Kavivarya Suresh Bhatt Audatorium, Nagpur](https://www.google.com/search?q=kavivarya+suresh+bhat+auditorium+nagpur&sxsrf=ALeKk03osxMvQm5B92lPqCYMqwC3ti6X2w:1626956565565&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiQyJ7B1fbxAhWFfn0KHedqAtQQ_AUoA3oECAEQBQ&biw=1920&bih=981)
 ![Kavivarya Suresh Bhat Audatorium](https://content3.jdmagicbox.com/comp/nagpur/t4/0712px712.x712.170922091111.s4t4/catalogue/suresh-bhat-auditorium-reshim-baug-nagpur-auditoriums-1sgblwtykx.jpg)
