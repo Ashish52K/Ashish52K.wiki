@@ -11,7 +11,7 @@
 ![Riverdale Heights Image 2](https://www.riverdalepune.com/riverdale-heights/images/club03.jpg)
 
 ## [Lotus Laxmi, Pune](http://lotusgroup.net.in/lotus-laxmi-1/)
-![https://im.proptiger.com/1/648715/6/lotus-group-laxmi-elevation-692254.jpeg?](Lotus Laxmi)
+![https://im.proptiger.com/1/648715/6/lotus-group-laxmi-elevation-692254.jpeg](Lotus Laxmi)
 
 
 ## [Kavivarya Suresh Bhatt Audatorium](https://www.google.com/search?q=kavivarya+suresh+bhat+auditorium+nagpur&sxsrf=ALeKk03osxMvQm5B92lPqCYMqwC3ti6X2w:1626956565565&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiQyJ7B1fbxAhWFfn0KHedqAtQQ_AUoA3oECAEQBQ&biw=1920&bih=981)
